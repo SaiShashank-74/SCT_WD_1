@@ -65,20 +65,20 @@ DRDO-NEXTGEN/
 ## 🌐 Live Demo
 
 GitHub Pages:
-https://krishna-7781.github.io/SCT_WD_1/
+https://saishashank-74.github.io/SCT_WD_1/
 
 ---
 
 ## 📁 Repository
 
 GitHub Repository:
-https://github.com/Krishna-7781/SCT_WD_1
+https://github.com/SaiShashank-74/SCT_WD_1
 
 ---
 
 ## 👨‍💻 Author
 
-A Sudarsan Krishna
+Thatipelli Sai Shashank
 
 B.Tech CSE Student
 
